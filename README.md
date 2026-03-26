@@ -1,2 +1,2 @@
-# discord_buddy
-A discord bot created using python
+# PythonInvaders
+A Space Invaders remake using python
